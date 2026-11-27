@@ -228,3 +228,7 @@ http://localhost:8501
 ## Conclusion
 
 This project demonstrates an end-to-end Machine Learning regression workflow, including data preprocessing, model training, cross-validation, hyperparameter tuning, model evaluation, model persistence, and deployment preparation using Streamlit.
+
+
+## you can use the deloyed app from this link
+https://house-price-predictor-9j9v32amcvr9acdrpvcsto.streamlit.app/ 
